@@ -19,3 +19,8 @@ A Helpdesk Ticketing System could improve the efficiency of managing all the iss
 * **Live chat** support.
 * **Organizing tickets** based on tags, like complaints is one tag, suggestions is one tag and so on.
 * Giving software as an **API** so that it can be incorporated in any website/app.
+***
+Source: 
+1. https://www.capterra.com/help-desk-software/
+2. https://www.trustradius.com/help-desk
+3. https://financesonline.com/help-desk-software-full-guide-types-features-pricing/
